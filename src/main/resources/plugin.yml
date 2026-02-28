@@ -1,0 +1,6 @@
+main: com.infinity.mcwebsocket.MCWebsocketIntegration
+name: ${project.name}
+version: ${project.version}
+author: [KK964]
+description: ${project.description}
+api-version: 1.21

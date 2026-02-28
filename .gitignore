@@ -1,0 +1,14 @@
+.idea/
+*.class
+*.log
+*.jar
+*.iml
+target/
+settings.xml
+
+# Custom Ignoring
+build_tools/
+*.zip
+*.txt
+build.bat
+test_websocket.py
